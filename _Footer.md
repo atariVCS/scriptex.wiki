@@ -1,0 +1,1 @@
+Scriptorum Exercitus Tabletop Army List Tool - (c) 2017 by Matthias Breiter, Licensed under Apache 2.0 Opensourc license

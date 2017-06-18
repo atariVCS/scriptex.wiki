@@ -1,4 +1,4 @@
-## Scriptorum Exercitus - Armylist Tool for Tabletop Game W40k 8e
+## Scriptorum Exercitus - Armylist Tool for W40k 8e
 This is a Windows .NET (Forms) Software written in C# aimed for use on the Windows Plattform.
 The official Binary is available (in German for now) at [my personal Homepage](http://www.ibbreiter.de/scriptorum)
 
@@ -6,10 +6,13 @@ The official Binary is available (in German for now) at [my personal Homepage](h
 To provide an easy to use free tool with full free editing abilities for W40k 8e
 
 ### What it can do so far
+You can actually crweate army lists for 8e, print them and you can actually edit all kinds of stuff with the build in free editor. So it is somewhat "complete for use" and I actually use it for my gaming lists.
 
 ### Things missing
+- Complete set of army-templates
 - HTML Output for the armylists (nice formatting...)
 - Multilanguage
+- A Windows certificate
 
 ### Ideas for the future
 - Better relations between the objects (rather use links than actual flattened object in storage)

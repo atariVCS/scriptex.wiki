@@ -6,7 +6,7 @@ The official Binary is available (in German for now) at [my personal Homepage](h
 To provide an easy to use free tool with full free editing abilities for W40k 8e
 
 ### What it can do so far
-You can actually crweate army lists for 8e, print them and you can actually edit all kinds of stuff with the build in free editor. So it is somewhat "complete for use" and I actually use it for my gaming lists.
+You can actually create army lists for 8e, print them and you can actually edit all kinds of stuff with the build in free editor. So it is somewhat "complete for use" and I actually use it for my gaming lists.
 
 ### Things missing
 - Complete set of army-templates
